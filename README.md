@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **yada202006@gmail.com.com** For Collaboration/Project or A
 
 - 🔭 **I’m currently working on:** Agentic AI
 - 🌱 **I’m currently learning:** AI/Devlopment
-- 👯 **I’m looking to collaborate ** if required
+- 👯 **I’m looking to collaborate** if required
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** yada202006@gmail.com
